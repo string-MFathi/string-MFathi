@@ -13,6 +13,5 @@ AI Agent Developer & Technical Product Manager with 4+ years of experience deliv
 I recently pivoted my career to focus 100% on AI Agent Development. My background in orchestrating complex products and startup operations (having co-founded and built platforms from the ground up) allows me to design AI agents that don't just generate text, but execute workflows and drive business value.
 
 ### 📫 Let's Connect!
-*   **LinkedIn:** [https://www.linkedin.com/in/mohamed-fathi-pm/]
-*   [📄 View / Download My CV](./Mohamed_Fathi_CV.pdf)
+*   **LinkedIn:** [https://www.linkedin.com/in/mohamed
 *   **Email:** [string.mohamedfathi@gmail.com]
